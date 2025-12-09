@@ -140,12 +140,3 @@ Press `q` in the OpenCV window to stop the stream.
 * [ ] Upload saved frames to cloud or dashboard
 
 ---
-
-## 📄 License
-
-MIT License
-
-```
-
-Let me know if you want to turn this into a Streamlit dashboard, deploy it as a web app, or add object/person detection alongside CLIP!
-```
